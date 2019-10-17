@@ -1,5 +1,3 @@
-# Dot Chart Visualizations
-
 ![Venn Diagram](VennChart.gif)
 
 *A [venn-style](#Ministry-Participation) dot chart with 3 base dataviews.*
