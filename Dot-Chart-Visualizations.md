@@ -47,7 +47,7 @@ View traditional metric numbers by hovering over the different buckets, or the v
 ## Take action
 Hovering over dots allows you display a custom lava template for that entity. Using the power of lava, you can display information, launch workflows, or start a communication.
 
-![](Hovering.gif)
+![](TakeAction.gif)
 
 # Ready to get started?
 
