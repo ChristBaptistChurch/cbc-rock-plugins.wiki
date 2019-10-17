@@ -52,4 +52,4 @@ Hovering over dots allows you display a custom lava template for that entity. Us
 
 # Ready to get started?
 
-Check out our tutorials on [configuring a visualization](wiki/Configuring) to get started.
+Check out our tutorials on [configuring a visualization](Configuring) to get started.
