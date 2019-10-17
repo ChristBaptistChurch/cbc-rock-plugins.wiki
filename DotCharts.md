@@ -2,7 +2,7 @@
 
 ![Venn Diagram](VennChart.gif)
 
-*A [venn-style](#Leave-no-one-behind) dot chart with 3 base dataviews.*
+*A [venn-style](#Ministry-Participation) dot chart with 3 base dataviews.*
 
 If your organization is like ours, as your toolsets become more and more digital (and more useful!), the data they generate begins to pile up. Workflows are created, groups are populated, and connection requests are initiated. But the larger the dataset becomes, the more difficult it can be to make sense of the data.
 
@@ -52,4 +52,4 @@ Hovering over dots allows you display a custom lava template for that entity. Us
 
 # Ready to get started?
 
-Check out our tutorials on [configuring a visualization](Configuring.md) to get started.
+Check out our tutorials on [configuring a visualization](wiki/Configuring) to get started.
