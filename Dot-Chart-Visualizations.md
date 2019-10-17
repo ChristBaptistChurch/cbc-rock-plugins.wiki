@@ -6,6 +6,8 @@ If your organization is like ours, as your toolsets become more and more digital
 
 Dot chart visualizations allow you to get a bird's eye view of your data by representing entities in dataviews as dots. They are interactive charts, infused with the power of DataViews and Lava, that display dots that represent entities in dataviews. Take a look at some examples.
 
+[(Jump to getting started)](#Ready-to-get-started)
+
 # Visualize your groups and dataviews
 
 You can visualize any data view (for any entity type) or any group in your database.
