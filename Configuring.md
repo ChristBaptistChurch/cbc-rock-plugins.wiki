@@ -1,6 +1,6 @@
 To visualize groups, use the [Group Visualizer](#Configuring-Group-Visualizer).
-To visualize dataviews, use the [Data View Visualizer](#Configuring-Data-View-Visualizer).
-To visualizes dataviews as a venn diagram, use the [Venn Visualizer](#Configuring-Venn-Visualizer).
+To visualize data views, use the [Data View Visualizer](#Configuring-Data-View-Visualizer).
+To visualizes data views as a venn diagram, use the [Venn Visualizer](#Configuring-Venn-Visualizer).
 
 For more ideas, check out our [Recipes](Recipes) page
 
