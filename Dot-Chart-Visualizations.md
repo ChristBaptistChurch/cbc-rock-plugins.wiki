@@ -44,8 +44,7 @@ View traditional metric numbers by hovering over the different buckets, or the v
 ![Hover to see a custom lava template](HoverMetrics.png)
 ![Hover over the title to see all numbers](TitleMetrics.png)
 
-## Get some context
-
+## Take action
 Hovering over dots allows you display a custom lava template for that entity. Using the power of lava, you can display information, launch workflows, or start a communication.
 
 ![](Hovering.gif)
