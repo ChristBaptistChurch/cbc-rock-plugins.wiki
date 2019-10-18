@@ -1,7 +1,5 @@
 ![Venn Diagram](ExtendedOverview.gif)
 
-*A [venn-style](#Ministry-Participation) dot chart with 3 base dataviews.*
-
 If your organization is like ours, as your toolsets become more and more digital (and more useful!), the data they generate begins to pile up. Workflows are created, groups are populated, and connection requests are initiated. But the larger the dataset becomes, the more difficult it can be to make sense of the data.
 
 Dot chart visualizations allow you to get a bird's eye view of your data by representing entities in dataviews or groups as dots in a visual diagram. They are interactive, allowing you to gather metrics, add filters, and even launch workflows. Here's a sample of some of the things you can build with dot charts.
