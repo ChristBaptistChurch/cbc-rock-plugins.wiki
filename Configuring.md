@@ -6,7 +6,7 @@ For more ideas, check out our [Recipes](Recipes) page
 
 # Configuring Data View Visualizer
 
-[![Data View Configuration Video](https://i.vimeocdn.com/video/824667346.webp?mw=1000&mh=750)](https://vimeo.com/368089796/838f321786)
+[![Data View Configuration Video](DataViewConfigurationThumbnail.png)](https://vimeo.com/368089796/838f321786)
 
 # Configuring Group Visualizer
 
