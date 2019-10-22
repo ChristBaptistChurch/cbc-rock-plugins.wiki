@@ -4,8 +4,10 @@ To visualizes data views as a venn diagram, use the [Venn Visualizer](#Configuri
 
 For more ideas, check out our [Recipes](Recipes) page
 
-# Configuring Group Visualizer
-
 # Configuring Data View Visualizer
+
+[![Data View Configuration Video](https://i.vimeocdn.com/video/824667346.webp?mw=1000&mh=750)](https://vimeo.com/368089796/838f321786)
+
+# Configuring Group Visualizer
 
 # Configuring Venn Visualizer
