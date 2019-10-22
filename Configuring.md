@@ -10,4 +10,6 @@ For more ideas, check out our [Recipes](Recipes) page
 
 # Configuring Group Visualizer
 
+[![Data View Configuration Video](GroupConfigurationThumbnail.png)](https://vimeo.com/368099239/b16bacfdee)
+
 # Configuring Venn Visualizer
